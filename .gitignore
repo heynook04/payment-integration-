@@ -1,0 +1,25 @@
+# Environments
+env/
+venv/
+.env
+
+# Dependencies
+node_modules/
+client/node_modules/
+
+# Next.js
+client/.next/
+client/out/
+
+# Django
+server/db.sqlite3
+server/__pycache__/
+server/*/__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+screenshots/
