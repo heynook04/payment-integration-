@@ -20,6 +20,3 @@ server/*/__pycache__/
 # OS
 .DS_Store
 Thumbs.db
-
-# Project-specific
-screenshots/
